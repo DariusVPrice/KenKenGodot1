@@ -1,7 +1,7 @@
 
 extends GridContainer
 
-const CELL_SCENE = preload("res://cell.tscn")
+const CELL_SCENE = preload("res://scenes/cell.tscn")
 
 # determines rows and columns, later we can update this to accept larger sizes
 var grid_size: int = 4
