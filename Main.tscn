@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://c3ouioktmfkdc"]
+
+[ext_resource type="Script" uid="uid://bmq2n43cpyn58" path="res://puzzle_board.gd" id="1_glv2v"]
+
+[node name="Main" type="Control" unique_id=700380474]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PuzzleScreen" type="Control" parent="." unique_id=60904812]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="BoardContainer" type="CenterContainer" parent="PuzzleScreen" unique_id=274239452]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="PuzzleBoard" type="GridContainer" parent="PuzzleScreen/BoardContainer" unique_id=465919739]
+layout_mode = 2
+columns = 4
+script = ExtResource("1_glv2v")
+
+[node name="NumberPad" type="Control" parent="PuzzleScreen" unique_id=1676668121]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ActionButtons" type="HBoxContainer" parent="PuzzleScreen" unique_id=1808213091]
+visible = false
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
