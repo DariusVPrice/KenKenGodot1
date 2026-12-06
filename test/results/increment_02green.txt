@@ -1,0 +1,91 @@
+
+res://test/unit/test_cell.gd
+* test_initial_cell_value
+* test_set_cell_value
+* test_clear_cell_value
+* test_cell_selection
+* test_cell_deselection
+* test_cell_selection_signal
+6/6 passed.
+
+
+res://test/unit/test_validator.gd
+* test_valid_cages
+* test_empty_cage
+* test_duplicate_cell_in_cage
+* test_overlapping_cages
+* test_disconnected_cage
+* test_invalid_cell_index
+* test_negative_cell_index
+* test_invalid_operator
+* test_negative_target
+* test_invalid_division_cage
+* test_unassigned_cell
+* test_empty_puzzle
+12/12 passed.
+
+
+res://test/integration/test_puzzle_board.gd
+* test_create_4x4_board
+* test_cell_indexes
+* test_create_6x6_board
+	32 Orphans
+		* [@Button@87:<Button#86302001131>(cell.gd)] + 1
+		* [@Button@89:<Button#86402664433>(cell.gd)] + 1
+		* [@Button@91:<Button#86503327735>(cell.gd)] + 1
+		* [@Button@93:<Button#86603991037>(cell.gd)] + 1
+		* [@Button@95:<Button#86704654339>(cell.gd)] + 1
+		* [@Button@97:<Button#86805317641>(cell.gd)] + 1
+		* [@Button@99:<Button#86905980943>(cell.gd)] + 1
+		* [@Button@101:<Button#87006644245>(cell.gd)] + 1
+		* [@Button@103:<Button#87107307547>(cell.gd)] + 1
+		* [@Button@105:<Button#87207970849>(cell.gd)] + 1
+		* [@Button@107:<Button#87308634151>(cell.gd)] + 1
+		* [@Button@109:<Button#87409297453>(cell.gd)] + 1
+		* [@Button@111:<Button#87509960755>(cell.gd)] + 1
+		* [@Button@113:<Button#87610624057>(cell.gd)] + 1
+		* [Cell:<Button#86100674629>(cell.gd)] + 1
+		* [@Button@85:<Button#86201337927>(cell.gd)] + 1
+* test_recreate_grid
+	32 Orphans
+		* [Cell:<Button#92274690142>(cell.gd)] + 1
+		* [@Button@187:<Button#92375353444>(cell.gd)] + 1
+		* [@Button@189:<Button#92476016746>(cell.gd)] + 1
+		* [@Button@191:<Button#92576680048>(cell.gd)] + 1
+		* [@Button@193:<Button#92677343350>(cell.gd)] + 1
+		* [@Button@195:<Button#92778006652>(cell.gd)] + 1
+		* [@Button@197:<Button#92878669954>(cell.gd)] + 1
+		* [@Button@199:<Button#92979333256>(cell.gd)] + 1
+		* [@Button@201:<Button#93079996558>(cell.gd)] + 1
+		* [@Button@203:<Button#93180659860>(cell.gd)] + 1
+		* [@Button@205:<Button#93281323162>(cell.gd)] + 1
+		* [@Button@207:<Button#93381986464>(cell.gd)] + 1
+		* [@Button@209:<Button#93482649766>(cell.gd)] + 1
+		* [@Button@211:<Button#93583313068>(cell.gd)] + 1
+		* [@Button@213:<Button#93683976370>(cell.gd)] + 1
+		* [@Button@215:<Button#93784639672>(cell.gd)] + 1
+* test_select_cell
+* test_change_selection
+* test_keyboard_number_entry
+* test_input_without_selection
+* test_invalid_number_entry
+* test_delete_number
+10/10 passed.
+
+
+
+
+==============================================
+= Run Summary
+==============================================
+
+Totals
+------
+Scripts               3
+Tests                28
+Passing Tests        28
+Asserts              66
+Time              0.446s
+
+
+---- All tests passed! ----

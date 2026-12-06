@@ -130,3 +130,31 @@ func get_neighbors(
 		neighbors.append(index + 1)
 
 	return neighbors
+
+func validate_rows(
+	_values: Array[int],
+	_grid_size: int
+) -> bool:
+	return false
+
+
+func validate_columns(
+	_values: Array[int],
+	_grid_size: int
+) -> bool:
+	return false
+
+
+func validate_cage_values(
+	_cage: KenKenCage,
+	_values: Array[int]
+) -> bool:
+	return false
+
+
+func is_solved(
+	_values: Array[int],
+	_cages: Array,
+	_grid_size: int
+) -> bool:
+	return false
