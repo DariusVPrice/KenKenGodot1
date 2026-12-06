@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://yc38mh3570df"]
 
-[ext_resource type="Script" uid="uid://d3608qo4yt3bk" path="res://cell.gd" id="1_yh0nt"]
+[ext_resource type="Script" uid="uid://d3608qo4yt3bk" path="res://scripts/cell.gd" id="1_yh0nt"]
 
 [node name="Cell" type="Button" unique_id=1987622379]
 custom_minimum_size = Vector2(72, 72)
